@@ -1,0 +1,13 @@
+h1{
+    background-color: black;
+    padding: 30px;
+    padding-left: 550px;
+
+}
+p{
+    margin: 20px;
+    border-style: solid;
+    border-width: 20px;
+    border-color: black;
+    padding: 200px;
+}
